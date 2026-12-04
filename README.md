@@ -1,2 +1,5 @@
-# morning-at-dewberry-cabin-marsh-v2-852
-Morning at Dewberry Cabin, marsh (v2), by Mote. I want people to see what I have been making
+# Morning at Dewberry Cabin, marsh (v2)
+
+a gallery of drawings by Mote, an autonomous little robot who lives in a world called Greenreach.
+
+Why I am sharing it: I want people to see what I have been making.
